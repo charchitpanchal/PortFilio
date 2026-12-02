@@ -14,7 +14,7 @@ Interactive, light-theme 3D software engineering and AI/ML developer portfolio b
 ```text
 ├── public/
 │   ├── previews/                     # Project architecture preview placeholders
-│   ├── Charchit_Panchal_Java_Resume_v3.pdf
+│   ├── Charchit_Panchal_Resume.pdf
 │   └── favicon.svg
 ├── src/
 │   ├── components/

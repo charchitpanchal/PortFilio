@@ -41,9 +41,13 @@ describe('Portfolio App', () => {
     const resumeLinks = screen.getAllByRole('link', { name: /Resume/i });
     expect(resumeLinks.length).toBeGreaterThanOrEqual(2);
     for (const link of resumeLinks) {
-      expect(link).toHaveAttribute('href', PROFILE.resumeUrl);
+      expect(link).toHaveAttribute('href', '/Charchit_Panchal_Resume.pdf');
+      expect(link).toHaveAttribute('target', '_blank');
       expect(link).toHaveAttribute('rel', 'noopener noreferrer');
     }
+
+    const downloadResumeBtn = screen.getByRole('link', { name: /Download Resume/i });
+    expect(downloadResumeBtn).toHaveAttribute('download', 'Charchit_Panchal_Resume.pdf');
   });
 
   it('toggles mobile navigation menu with accessible aria-expanded state', async () => {

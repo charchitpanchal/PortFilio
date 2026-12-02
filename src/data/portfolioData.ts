@@ -33,8 +33,8 @@ export const PROFILE = {
     'https://mail.google.com/mail/?view=cm&fs=1&to=charchitpanchal1302@gmail.com&su=Portfolio%20Inquiry',
   githubUrl: 'https://github.com/charchitpanchal',
   linkedinUrl: 'https://www.linkedin.com/in/charchit-panchal-260262280/',
-  resumeUrl: '/Charchit_Panchal_Java_Resume_v3.pdf',
-  resumeFileName: 'Charchit_Panchal_Java_Resume_v3.pdf',
+  resumeUrl: '/Charchit_Panchal_Resume.pdf',
+  resumeFileName: 'Charchit_Panchal_Resume.pdf',
   aboutSummary: [
     'I am an Integrated M.Tech Software Engineering student at VIT Vellore (CGPA: 8.8) focused on software engineering, backend architecture, and applied machine learning.',
     'My work spans building resilient REST APIs and monitoring platforms in Python and Java, as well as developing ML-driven static analysis and software supply-chain threat intelligence tools.',
